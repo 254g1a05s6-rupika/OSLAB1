@@ -57,4 +57,4 @@
 ### echo $HOME COMMAND
 ![DISPLAYS users directory](images.1/image.png)
 chmod 740 file command
-![chmod sets all rights for users ](chmod.png)
+![chmod sets all rights for users](images.1/chmod.png)
