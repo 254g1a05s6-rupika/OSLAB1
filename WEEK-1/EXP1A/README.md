@@ -56,4 +56,5 @@
 ![long listing of the files](images.1/ls_xl.png)
 ### echo $HOME COMMAND
 ![DISPLAYS users directory](images.1/image.png)
-
+chmod 740 file command
+![chmod sets all rights for users ](chmod.png)
