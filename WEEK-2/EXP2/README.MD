@@ -133,7 +133,6 @@ Step 3: Execute the program
 Step 4: Display the created file
 ### UNIX LAB
 ### OUTPUT
-[UNIUX FILE](unixlab)
 ![commands of wait,exit,getpid](<2a commands.png>)
 ### RESULT
 Thus, the program using UNIX system calls such as fork(), exec(), getpid(), wait(), stat(), opendir(), readdir(), open(), write(), close() and exit() was executed successfully.
