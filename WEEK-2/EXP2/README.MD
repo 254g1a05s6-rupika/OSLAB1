@@ -2,7 +2,7 @@
 ### AIM
  To write programs using UNIX operating system calls such as fork(), exec(), getpid(), exit(), wait(), close(), stat(), opendir() and readdir().
 
-### PROGRAM: exp2.c
+### PROGRAM: exp2
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
@@ -125,16 +125,15 @@ This is an example file.
 Operating Systems Lab.
  ### EXECUTION
 Step 1: Navigate to the folder
-cd WEEK2/EXP-2
+ cd WEEK2/EXP-2
 Step 2: Compile the program
-gcc exp2.c -o exp2
+ gcc EXP2.c -o EXP2
 Step 3: Execute the program
-./exp2
+ ./EXP2
 Step 4: Display the created file
-cat testfile.txt
+### UNIX LAB
 ### OUTPUT
-
-### OUTPUT
-
+[UNIUX FILE](unixlab)
+![commands of wait,exit,getpid](<2a commands.png>)
 ### RESULT
 Thus, the program using UNIX system calls such as fork(), exec(), getpid(), wait(), stat(), opendir(), readdir(), open(), write(), close() and exit() was executed successfully.
