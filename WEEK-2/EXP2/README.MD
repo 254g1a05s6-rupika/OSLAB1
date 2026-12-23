@@ -1,6 +1,6 @@
-### Experiment 2: UNIX System Calls
+## Experiment 2: UNIX System Calls
 ### AIM
- To write programs using UNIX operating system calls such as fork(), exec(), getpid(), exit(), wait(), close(), stat(), opendir() and readdir().
+ #### To write programs using UNIX operating system calls such as fork(), exec(), getpid(), exit(), wait(), close(), stat(), opendir() and readdir().
 
 ### PROGRAM: exp2
 #include <stdio.h>
